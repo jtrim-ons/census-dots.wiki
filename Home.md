@@ -1,12 +1,12 @@
-# Some notes about how other people have done dot-density maps
+## Some notes about how other people have done dot-density maps
 
-## https://www.nytimes.com/interactive/2015/07/08/us/census-race-map.html
+### https://www.nytimes.com/interactive/2015/07/08/us/census-race-map.html
 
 (This isn't very recent. I should look at a newer NY Times map)
 
 See `function getDots` [here](https://static01.nyt.com/newsgraphics/2015/07/08/census-map/0e13706b21b2d3c74408a9adc4b6e011e8bd540a/map2.js). It looks like the dots are created in the browser, with a canvas used to detect whether a candidate point is in a polygon.
 
-## https://edition.cnn.com/interactive/2021/us/census-race-ethnicity-map/
+### https://edition.cnn.com/interactive/2021/us/census-race-ethnicity-map/
 
 Dots are in `.vector.pbf` tiles, and the colours seem to be baked into the tiles. See the snippet below, which was created by converting to GeoJSON using ogr2ogr.
 
