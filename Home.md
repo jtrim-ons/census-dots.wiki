@@ -26,3 +26,7 @@ Dots are in `.vector.pbf` tiles, and the colours seem to be baked into the tiles
 ```
 
 The dot placement looks very nice - as if overlaps between points were somehow avoided as much as possible.
+
+### https://observablehq.com/@bmschmidt/one-vote-one-dot-nyc-2021
+
+This looks amazing!
