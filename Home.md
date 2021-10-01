@@ -25,7 +25,7 @@ Dots are in `.vector.pbf` tiles, and the colours seem to be baked into the tiles
 { "type": "Feature", "properties": { "fill": "#86d1f7", "r": 1 }, "geometry": { "type": "MultiPoint", "coordinates": [ [ 55.0, 424.0 ] ] } },
 ```
 
-The dot placement looks very nice - as if overlaps between points were somehow avoided as much as possible.
+The dot placement is very nice.  This [blog post](https://www.mapbox.com/blog/cnn-maps-the-most-diverse-usa-ever) describes how they did it, and is very helpful for lots of things like removing rivers.
 
 ### https://observablehq.com/@bmschmidt/one-vote-one-dot-nyc-2021
 
